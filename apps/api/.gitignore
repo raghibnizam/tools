@@ -1,0 +1,30 @@
+cat > apps/api/.gitignore << 'EOF'
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Environment (SECRETS — never commit)
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+EOF

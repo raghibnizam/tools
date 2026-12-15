@@ -1,0 +1,23 @@
+{
+  "name": "87tools",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:api": "npm run dev --workspace=apps/api"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "^1.171.0",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tanstack/router-devtools": "^1.167.5",
+    "@tanstack/router-plugin": "^1.170.1"
+  }
+}
